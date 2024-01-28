@@ -4,6 +4,8 @@ Module Name: console.py
 Description: Provides a command line interpreter for managing
              the created models
 """
+import utils.transport
+import utils.session
 import cmd
 import sys
 from models.base_model import BaseModel
